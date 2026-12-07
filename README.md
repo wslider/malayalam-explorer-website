@@ -24,8 +24,8 @@ Designed for the Malayali diaspora, language learners, travelers to Kerala, and 
 ## Screenshots
 
 ![Flashcards](https://raw.githubusercontent.com/wslider/malayalam-explorer-website/main/images/flashcards-malayalamSide.png)
-![Kerala Map](https://raw.githubusercontent.com/wslider/malayalam-explorer-website/main/images/kerala-map-landscape.png)
-![Munnar](https://raw.githubusercontent.com/wslider/malayalam-explorer-website/main/images/munnar-hillstation.jpg)
+
+
 ![Varkala Beach](https://raw.githubusercontent.com/wslider/malayalam-explorer-website/main/images/varkala-beach-path.jpg)
 
 ## Project Pages
